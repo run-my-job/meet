@@ -1,17 +1,13 @@
 name: Sync main to sandbox-production
 
-on:
-  push:
-    branches:
-      - main
-
+on: push
 permissions:
   contents: write
   pull-requests: write
 
 jobs:
   sync:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
 
     steps:
       - name: Checkout code
